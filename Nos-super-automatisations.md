@@ -20,7 +20,7 @@
 * Send Whatsapp
 * Send Messenger
 * Bouton achat PQ
-* Room assistant
+* Room assistant - map your house (utiliser raspberry 0, vieux tel, raspberry main BLE)
 * Led escaliers
 * Détecteur infrarouge manette universelle
 * Boîte à gâteaux connectée sur ta balance
