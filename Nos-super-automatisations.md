@@ -33,3 +33,7 @@
 * Chez moi c'est Versailles
 * Fontaine à eau connectée
 * Imprimer intelligemment
+* Utiliser les vieux téléphones caméras et capteurs
+* bouton UI private mode
+* Cafetière connectée
+* Utiliser montre connectée
